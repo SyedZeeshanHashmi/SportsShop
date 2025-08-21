@@ -1,0 +1,22 @@
+export const products = [
+  { id: 1, name: "Cricket Bat", price: 2500, image: "bat.jpeg" },
+  { id: 2, name: "Cricket Ball", price: 500, image: "ball.jpeg" },
+  { id: 3, name: "Football", price: 1200, image: "football.jpeg" },
+  { id: 4, name: "Basketball", price: 1500, image: "https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=800&auto=format&fit=crop" },
+  { id: 5, name: "Tennis Racket", price: 3200, image: "TennisRacket.jpeg" },
+  { id: 6, name: "Tennis Ball (Pack)", price: 600, image: "Tball.jpeg" },
+  { id: 7, name: "Badminton Racket", price: 2100, image: "batminton.jpeg" },
+  { id: 8, name: "Shuttlecock", price: 300, image: "cock.jpeg" },
+  { id: 9, name: "Hockey Stick", price: 2700, image: "https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=800&auto=format&fit=crop" },
+  { id:10, name: "Boxing Gloves", price: 1900, image: "https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=800&auto=format&fit=crop" },
+  { id:11, name: "Skipping Rope", price: 350, image: "SkippingRope.jpeg" },
+  { id:12, name: "Yoga Mat", price: 899, image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=800&auto=format&fit=crop" },
+  { id:13, name: "Dumbbells (Pair)", price: 2400, image: "Dumbbells.jpeg" },
+  { id:14, name: "Cricket Helmet", price: 1800, image: "https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=800&auto=format&fit=crop" },
+  { id:15, name: "Cricket Pads", price: 1600, image: "Cpad.jpeg" },
+  { id:16, name: "Swimming Goggles", price: 750, image: "SwimmingGoggles.jpeg" },
+  { id:17, name: "Running Shoes", price: 4200, image: "RunningShoe.jpeg" },
+  { id:18, name: "Cycling Helmet", price: 2300, image: "https://images.unsplash.com/photo-1519345182560-3f2917c472ef?q=80&w=800&auto=format&fit=crop" },
+  { id:19, name: "Table Tennis Bat", price: 1100, image: "https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=800&auto=format&fit=crop" },
+  { id:20, name: "Volleyball", price: 999, image: "volleyball.jpeg" }
+]

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sports Shop</title>
+    <style>
+      *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Helvetica Neue',Arial,'Noto Sans',sans-serif;background:#0b1220;color:#e8eefc}
+      header{position:sticky;top:0;z-index:10;background:#0f1730;border-bottom:1px solid #1f2a44}
+      .container{max-width:1100px;margin:0 auto;padding:12px 16px}
+      .row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+      .brand{font-weight:800;letter-spacing:.5px}
+      .spacer{flex:1}
+      input[type="text"]{padding:10px 12px;border-radius:10px;border:1px solid #2a375f;background:#0b1329;color:#e8eefc;min-width:220px}
+      button, .btn{padding:10px 14px;border:none;border-radius:12px;background:#2e5bff;color:white;cursor:pointer;font-weight:600}
+      button.secondary{background:#243255}
+      button:disabled{opacity:.6;cursor:not-allowed}
+      .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;padding:20px 0}
+      .card{background:#0f1730;border:1px solid #1f2a44;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+      .card img{width:100%;height:160px;object-fit:cover;background:#0b1220}
+      .card .body{padding:12px;display:flex;flex-direction:column;gap:8px;flex:1}
+      .price{opacity:.9}
+      .footer{margin-top:28px;padding:20px 0;border-top:1px solid #1f2a44;display:flex;gap:12px;justify-content:center}
+      a{color:#aecdff;text-decoration:none}
+      .pill{padding:4px 8px;background:#1a2340;border:1px solid #2a375f;border-radius:999px;font-size:12px}
+      .cart{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:999px;background:#1a2340;border:1px solid #2a375f}
+      .top-links a{margin-left:8px}
+      .empty{opacity:.7;text-align:center;padding:24px}
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
