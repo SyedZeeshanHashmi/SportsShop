@@ -1,6 +1,6 @@
 # Sports Shop React (Vite)
 
-A minimal MERN-frontend style demo in **React + Vite** with:
+
 - 20 sports products (dummy images via Unsplash URLs)
 - Add to Cart (client-side)
 - Search filter (only matching items appear)
